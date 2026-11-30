@@ -1,0 +1,18 @@
+# Build story | What the skill adds
+
+0.1.0 produced a source-linked review worksheet; the first setup exposed two input cases in one packet. 0.1.1 split the inputs and explicitly grounded the main-home checkbox. One fictional ready case was rendered on the official template after scoring; a missing employer W-2 correctly stopped. The next developmental pilot used 12 fresh fictional fixtures across three sessions. Six eligible worksheets matched the independently checked IRS dollar outcomes and six were correctly held. This was not 12 individually independent sessions.
+
+A low-income example exposed a useful review detail: no EIC amount does not always mean the 27c box is unchecked. The final IRS instructions direct a different checkbox disposition for a late first qualifying SSN. The independent answer-key summary initially omitted the checkbox; the worker identified and sourced it. We made that check explicit rather than scoring the omission as a model failure.
+
+0.1.2 adds a typed form handoff, including explicit blank versus zero, sourced checkbox values, untrusted/wrong-person source handling, and a hold for an unresolved refund disposition. It does not perform e-filing, access real records, or add tax categories. The prepared output is a line map and worksheet. A separate ordinary PDF operation copied already checked values into a review sample; it did not calculate, correct, or supply the tax result. The example was reopened and 23 amount dispositions and four selections were checked, then both pages visually inspected.
+
+## Matched comparison
+
+- Model: GPT-6.2 Sol, medium reasoning, two fresh sessions per arm with three fictional cases each. Same six case inputs, rules task and final IRS sources. One arm got the versioned skill; the other received only the scoped task. Each session opened only its assigned inputs, one at a time, without answer keys. These were matched model sessions, not 12 individually isolated attempts and not a statistical sample.
+- Both conditions matched the separately worked IRS answer on material monetary outcomes for **3/3 eligible cases**, and correctly held **3/3 required holds**. The skill also supplied a complete structured and typed handoff for **3/3** eligible cases and no lines map for any hold. The baseline was not required to emit JSON; do not count lack of JSON as a tax error. Some baseline nonentry lines were represented as numeric zeros; the distinction matters for faithful transfer, even when the dollar outcome matches.
+- Examples exercised corrected withholding, a positive taxable income that lands in a zero-tax table row, a small balance due with a duplicate excluded, unresolved refund election, applicable out-of-scope EIC, and missing source evidence. First outputs are preserved privately. Only M02 has been retired into the public worked examples. An independent reviewer checked against official IRS materials manually; this is **not independent tax software certification** or evidence of 99% accuracy.
+- Result: we saw **no numeric accuracy lift** over the scoped prompt in this small comparison. The demonstrated value was predictable output, evidence and a safe downstream handoff. More claims need a larger held-out benchmark, exact per-line scoring, and an independently prepared same-year reference.
+
+## Version and rollback
+
+The public [v1.0.0 baseline](https://github.com/jonathon2333/tax-prep-2027/releases/tag/v1.0.0) remains unchanged. The older 50-case author score is separate from this tested prototype. The standalone 0.1.2 skill is additive. Use the v1.0.0 tag to reproduce the earlier portfolio experiment, and this version's exact commit and checksums to reproduce this one. A later year or filer profile needs separate criteria and evidence.
