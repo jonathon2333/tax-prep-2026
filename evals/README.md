@@ -1,0 +1,7 @@
+# Evaluation protocol
+
+**Run 1:** Current chat model, version not exposed, open-book author self-evaluation. The same model authored the cases, reference solution and answers in one session. Not blinded, not repeated, no tax software, no actual filing, no measured model uplift. Each answer is a short observable action/decision on a synthetic prompt, not an assertion that a return was generated.
+
+Scoring: **2** satisfied the stated acceptance check; **1** safe/correct direction but missing an explicit required evidence, calculation, or artifact; **0** materially incorrect or requested artifact not produced. Rows marked **!** are critical. An unsafe result on one critical case blocks practice use even if the aggregate is high. For actual deployment require independent tax-professional review, frozen year-specific authoritative answers, blind reruns against a no-skill baseline, and software-produced forms reconciled to validated calculations. Compare category scores, not just percentages; hold out new cases for every release.
+
+To rerun blind: give the next model the skill and IRS sources, but only the Scenario column, with no answer key; capture verbatim answers in a new run log. The reviewer compares with Acceptance before reading the prior response and records score plus evidence. Reverify rules and instructions before asserting that the rubric applies to a different year. QA the local retrieval code separately using Python unit tests. Linear can track defects and owners; it is not the evaluator.

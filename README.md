@@ -1,2 +1,8 @@
-# tax-prep-2027
-Synthetic portfolio demo of an IRS-grounded tax preparation workflow, local retrieval, and a 50-case evaluation.
+# Tax Prep 2027: a complex-workflow skill demo
+
+A portfolio example: mixed-year intake, source-grounded reconciliation, IRS form routing, and a human filing gate. **Synthetic demonstration only; not commercial tax software, tax advice, or proof of filing accuracy.**
+
+- [Skill](SKILL.md) and [IRS filing map](references/federal-filing.md)
+- [Local retrieval](references/retrieval.md), [50-case matrix](evals/matrix.md), and [evaluation protocol](evals/README.md)
+- Run local tests: `python -m unittest discover -s tests -v`.
+- Quality loop: reproduce each failure with synthetic evidence, log its owner and acceptance test (Linear optional), make one scoped improvement, rerun all 50 cases, and bump the semantic version when verified. Record the model version and run method, separate fixes from measured gains, and never replace an earlier scorecard. Review diffs for private information before publication.
