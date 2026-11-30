@@ -1,4 +1,6 @@
-# Tax Prep 2027: a complex-workflow skill demo
+# Tax Prep 2026: a complex-workflow skill demo
+
+**2026 filing season · 2025 tax year.** The [standalone skill](skill-only/README.md) uses final 2025 IRS rules and Form 1040. The repository name and historical version tags are unchanged to preserve earlier links and evidence.
 
 A portfolio example: mixed-year intake, source-grounded reconciliation, IRS form routing, and a human filing gate. **Synthetic demonstration only; not commercial tax software, tax advice, or proof of filing accuracy.**
 
