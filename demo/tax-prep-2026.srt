@@ -1,0 +1,73 @@
+1
+00:00:00,388 --> 00:00:04,414
+I built a tax-prep skill to answer one question:
+
+2
+00:00:04,819 --> 00:00:09,474
+Can it do the math when it has the facts, and stop when it doesn't?
+
+3
+00:00:10,043 --> 00:00:14,379
+I tested it on a narrow scope: fictional 2025 federal returns
+
+4
+00:00:14,500 --> 00:00:20,302
+for single filers with ordinary W-2 wages and the standard deduction.
+
+5
+00:00:20,853 --> 00:00:24,586
+I locked the answer key before the runs.
+
+6
+00:00:25,138 --> 00:00:27,914
+Here's a case that could go through.
+
+7
+00:00:28,466 --> 00:00:32,293
+The W-2 fields gave it wages and withholding.
+
+8
+00:00:32,897 --> 00:00:38,853
+The worksheet came back ready for review, with $29 in overpayment.
+
+9
+00:00:39,379 --> 00:00:42,284
+Those fields matched the answer key.
+
+10
+00:00:42,888 --> 00:00:46,241
+Here's the one I care about just as much.
+
+11
+00:00:46,905 --> 00:00:51,983
+The intake expected two W-2s, but only one was present.
+
+12
+00:00:52,586 --> 00:00:56,017
+The skill put the case on hold, named the missing employer,
+
+13
+00:00:56,043 --> 00:00:58,543
+and didn't give a final tax result.
+
+14
+00:00:59,121 --> 00:01:05,500
+Across a hundred cases, it made the right proceed-or-hold decision every
+time.
+
+15
+00:01:06,026 --> 00:01:10,629
+All fifty eligible worksheets matched the expected fields.
+
+16
+00:01:11,172 --> 00:01:13,948
+This run started with structured data.
+
+17
+00:01:14,569 --> 00:01:20,828
+The next test is reading the source PDF files and checking an unsigned
+form.
+
+18
+00:01:21,440 --> 00:01:23,422
+Nothing here was filed.
