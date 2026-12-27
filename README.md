@@ -1,5 +1,7 @@
 # Tax Prep 2026: a complex-workflow skill demo
 
+**Connection requirements:** [Connected components, setup and verification](docs/CONNECTIONS.md).
+
 ## 85-second demo
 
 [Watch or download the captioned demo (MP4)](https://raw.githubusercontent.com/jonathon2333/tax-prep-2026/main/demo/tax-prep-2026.mp4) · [Caption file (SRT)](demo/tax-prep-2026.srt)
